@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>W3Schools Register</title>
+  <style>
+    .outer-container {
+     border:1px solid #f90606;
+     padding: 20px;
+     width: 300px;
+     margin-left: auto;
+      margin-right: auto;
+    }
+    .inner-container {
+      border: 1px solid #3deb11;
+      padding: 20px;
+    }
+    .form-container {
+      border: 1px solid #270ffe;
+      padding: 20px;
+    }
+    .text-container {
+      border: 1px solid #ed0556;
+      padding:10px;
+      margin-bottom: 20px;
+    }
+    .subscription-container {
+      border: 1px solid #c2f103;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+   input{
+    padding:10px;
+  
+   }
+   button{
+    padding:10px;
+   }
+  </style>
+</head>
+<body style ="font-family: Arial, sans-serif;"> 
+<div class ="outer-container"> 
+  <div class ="inner-container" >
+    <div class="headinhg-container">
+       <h2>Register on W3Schools</h2>
+        <h1>Create your account</h1>
+         <h4>Already have an account? <a href="login.html">Login here</a></h4>
+    </div>
+    <div class ="form-container">
+       <form action="login.html" method="post">
+       <div class ="text-container">
+       <input type="text" id="fullname" placeholder="fullname" required><br><br>
+       <input type="email" id="email"  placeholder="email" required><br><br>
+       <input type="text" id="username"  placeholder="username" required><br><br>
+       <input type="password" id="password"placeholder ="password" required><br><br>
+       <input type="password" id="confirm" placeholder="confirm" required><br><br>
+       </div>
+      <div class ="subscription-container">
+         <label for="newsletter">
+          <input type="checkbox" id="newsletter" name="newsletter"> <span>Email me with new and updates</span></label><br><br>
+          <p> by sigining up you agree to the <a href="#">Terms and Conditions</a> and <a href="#">Privacy Policy</a></p><br>
+      </div>
+      </form>
+        <button >Create Account</button>
+        
+    </div>
+    <p>this site is protected by reCAPTCHA ans the GOOGLE <a href="#">Terms and Conditions</a> and <a href="#">Privacy Policy</a></p>
+  </div>
+</div>
+</body>
+</html>

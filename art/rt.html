@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Box Model Nature Scene</title>
+  <style>
+    body {
+      margin: 0;
+      background: #87ceeb; 
+      overflow: hidden;
+    }
+
+    .scene {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+    }
+    .sun {
+      position: absolute;
+      top: 40px;
+      right: 100px;
+      width: 80px;
+      height: 80px;
+      background: yellow;
+      border-radius: 50%;
+      box-shadow: 0 0 25px gold;
+    }
+    .rainbow {
+      position: absolute;
+      top: 50px;
+      left: 50px;
+      width: 300px;
+      height: 150px;
+    }
+
+    .arc {
+      position: absolute;
+      border-radius: 50%;
+      border: 10px solid transparent;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .arc1 { border-top: 10px solid red; }
+    .arc2 { border-top: 10px solid orange; top: 10px; left: 10px; width: 280px; height: 130px; }
+    .arc3 { border-top: 10px solid yellow; top: 20px; left: 20px; width: 260px; height: 110px; }
+    .arc4 { border-top: 10px solid green; top: 30px; left: 30px; width: 240px; height: 90px; }
+    .arc5 { border-top: 10px solid blue; top: 40px; left: 40px; width: 220px; height: 70px; }
+    .arc6 { border-top: 10px solid indigo; top: 50px; left: 50px; width: 200px; height: 50px; }
+    .arc7 { border-top: 10px solid violet; top: 60px; left: 60px; width: 180px; height: 30px; }
+    .hill {
+      position: absolute;
+      bottom: 80px;
+      background: #3d2223;
+      border-radius: 50%;
+    }
+
+    .hill1 {
+      left: 0;
+      width: 300px;
+      height: 200px;
+    }
+
+    .hill2 {
+      left: 200px;
+      width: 400px;
+      height: 250px;
+    }
+
+    .hill3 {
+      left: 500px;
+      width: 300px;
+      height: 180px;
+    }
+
+    .grass {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 100px;
+      background: #32CD32;
+    }
+    .river {
+      position: absolute;
+      bottom: 0;
+      left: 60%;
+      width: 40%;
+      height: 120px;
+      background: #1e90ff;
+      transform: skewX(-10deg);
+      border-top-left-radius: 100px;
+    }
+
+    
+    .house {
+      position: absolute;
+      bottom: 100px;
+      left: 150px;
+      width: 120px;
+      height: 100px;
+      background: #ffcc99;
+      border: 4px solid #964B00;
+      box-sizing: border-box;
+    }
+
+    .roof {
+      position: absolute;
+      top: -60px;
+      left: -20px;
+      width: 0;
+      height: 0;
+      border-left: 80px solid transparent;
+      border-right: 80px solid transparent;
+      border-bottom: 60px solid #8B0000;
+    }
+
+    .door {
+      width: 30px;
+      height: 50px;
+      background: #654321;
+      position: absolute;
+      bottom: 0;
+      left: 45px;
+    }
+
+    .window {
+      width: 25px;
+      height: 25px;
+      background: #add8e6;
+      border: 2px solid #333;
+      position: absolute;
+    }
+
+    .window.left {
+      top: 20px;
+      left: 10px;
+    }
+
+    .window.right {
+      top: 20px;
+      right: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="scene">
+    <div class="sun"></div>
+
+    <div class="rainbow">
+      <div class="arc arc1"></div>
+      <div class="arc arc2"></div>
+      <div class="arc arc3"></div>
+      <div class="arc arc4"></div>
+      <div class="arc arc5"></div>
+      <div class="arc arc6"></div>
+      <div class="arc arc7"></div>
+    </div>
+    <div class=" hill hill1"></div>
+    <div class="  hill hill2"></div>
+    <div class=" hill hill3"></div>
+    </div>
+    <div class="grass"></div>
+    <div class="river"></div>
+
+    <div class="house">
+      <div class="roof"></div>
+      <div class="door"></div>
+      <div class="window left"></div>
+      <div class="window right"></div>
+    </div>
+  </div>
+</body>
+</html>

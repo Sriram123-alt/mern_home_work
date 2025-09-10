@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>IRCTC Ticket Booking Form</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+  }
+
+  h1 {
+    text-align: center;
+    background-color: #004080;
+    color: white;
+    padding: 20px 0;
+    margin: 0;
+  }
+
+  form {
+    background-color: white;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+
+  label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+  }
+
+  input[type="text"],
+  input[type="number"],
+  input[type="tel"],
+  input[type="email"],
+  input[type="date"],
+  select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+
+  input[type="submit"],
+  input[type="reset"] {
+    background-color: #004080;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 10px;
+    font-weight: bold;
+  }
+
+  input[type="submit"]:hover,
+  input[type="reset"]:hover {
+    background-color: #003060;
+  }
+
+  @media (max-width: 600px) {
+    form {
+      padding: 20px;
+      width: 90%;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+      width: 100%;
+      margin: 10px 0;
+    }
+  }
+</style>
+
+</head>
+<body>
+
+  <h1>IRCTC Ticket Booking Form</h1>
+
+  <form action="/submit-booking" method="post">
+    
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name" required><br><br>
+
+    <label for="age">Age:</label><br>
+    <input type="number" id="age" name="age" required><br><br>
+
+    <label for="gender">Gender:</label><br>
+    <select id="gender" name="gender" required>
+      <option value="">--Select--</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+      <option value="other">Other</option>
+    </select><br><br>
+
+    <label for="source">From Station:</label><br>
+    <input type="text" id="source" name="source" required><br><br>
+
+    <label for="destination">To Station:</label><br>
+    <input type="text" id="destination" name="destination" required><br><br>
+
+    <label for="date">Journey Date:</label><br>
+    <input type="date" id="date" name="date" required><br><br>
+
+    <label for="class">Class:</label><br>
+    <select id="class" name="class" required>
+      <option value="">--Select--</option>
+      <option value="sleeper">Sleeper (SL)</option>
+      <option value="3ac">3rd AC (3A)</option>
+      <option value="2ac">2nd AC (2A)</option>
+      <option value="1ac">1st AC (1A)</option>
+    </select><br><br>
+
+    <label for="passengers">Number of Passengers:</label><br>
+    <input type="number" id="passengers" name="passengers" required><br><br>
+
+    <label for="mobile">Mobile Number:</label><br>
+    <input type="tel" id="mobile" name="mobile" required><br><br>
+
+    <label for="email">Email ID:</label><br>
+    <input type="email" id="email" name="email"><br><br>
+
+    <input type="submit" value="Book Ticket">
+    <input type="reset" value="Reset Form">
+
+  </form>
+
+</body>
+</html>

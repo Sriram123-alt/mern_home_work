@@ -1,0 +1,46 @@
+body {
+  font-family: sans-serif;
+  background: #f9f9f9;
+  padding: 2rem;
+  text-align: center;
+}
+
+#taskInput {
+  padding: 0.5rem;
+  width: 200px;
+  margin-bottom: 1rem;
+}
+
+#addBtn, #clearBtn {
+  padding: 0.5rem 1rem;
+  margin: 0.5rem;
+  cursor: pointer;
+}
+
+#taskList {
+  margin-top: 1rem;
+  background: #fff;
+  padding: 1rem;
+  color: #000; 
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.task {
+  padding: 0.3rem;
+  margin-bottom: 0.1rem;
+  color: #333;
+}
+
+
+#emptyMessage {
+  color: #888;
+  font-style: italic;
+  margin-top: 1rem;
+}
+.error {
+  color: red;
+  font-weight: bold;
+  display: none; 
+  margin: 0.5rem 0;
+}

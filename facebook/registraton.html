@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Facebook – Sign Up</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+  }
+
+  h1 {
+    text-align: center;
+    color: #1877f2;
+    font-size: 48px;
+    margin-top: 40px;
+  }
+
+  p {
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+    margin: 5px 0;
+  }
+
+  form {
+    background-color: #fff;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+  }
+
+  input[type="text"],
+  input[type="password"],
+  select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+  }
+
+  select {
+    width: 32%;
+    display: inline-block;
+    margin-right: 2%;
+  }
+
+  input[type="radio"] {
+    margin-right: 8px;
+    margin-top: 10px;
+  }
+
+  input[type="submit"] {
+    background-color: #42b72a;
+    color: white;
+    font-weight: bold;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    width: 100%;
+    cursor: pointer;
+    font-size: 16px;
+  }
+
+  input[type="submit"]:hover {
+    background-color: #36a420;
+  }
+
+  a {
+    color: #1877f2;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  form p {
+    text-align: center;
+    margin-top: 20px;
+  }
+</style>
+
+</head>
+<body>
+
+  <h1>Facebook</h1>
+  <p>Create a new account</p>
+  <p>It’s quick and easy.</p>
+
+  <form action="login.html" method="post">
+
+    <label for="fname">First name:</label><br>
+    <input type="text" id="fname" name="fname"><br><br>
+
+    <label for="lname">Surname:</label><br>
+    <input type="text" id="lname" name="lname"><br><br>
+
+    <label for="signup_email">Mobile number or email:</label><br>
+    <input type="text" id="signup_email" name="signup_email"><br><br>
+
+    <label for="signup_password">New password:</label><br>
+    <input type="password" id="signup_password" name="signup_password"><br><br>
+
+    <label>Date of birth:</label><br>
+    <select name="day">
+      <option>1</option>
+      <option>2</option>
+      <option>3</option>
+      <!-- Add more days -->
+    </select>
+    <select name="month">
+      <option>Jan</option>
+      <option>Feb</option>
+      <option>Mar</option>
+      <!-- Add more months -->
+    </select>
+    <select name="year">
+      <option>2000</option>
+      <option>2001</option>
+      <option>2002</option>
+      <!-- Add more years -->
+    </select><br><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" name="gender" value="female"> Female<br>
+    <input type="radio" name="gender" value="male"> Male<br>
+    <input type="radio" name="gender" value="custom"> Custom<br><br>
+
+    <input type="submit" value="Sign Up">
+  </form>
+
+  <p>Already have an account? <a href="login.html">Log In</a></p>
+
+</body>
+</html>
